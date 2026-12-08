@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title>NeuroMarket logo</title>
+  <rect width="160" height="160" rx="32" fill="#2563eb"/>
+  <path d="M40 104V56l40 48V56m40 48V56l-40 48" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+</svg>

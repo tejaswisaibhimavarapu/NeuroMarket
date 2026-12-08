@@ -1,0 +1,84 @@
+{
+  "evaluation_type": "fixture-based rubric smoke test",
+  "response_source": "hard-coded fixtures",
+  "provider_evaluated": false,
+  "retrieval_evaluated": false,
+  "mean_overall_score": 91.0,
+  "mean_grounding_score": 100.0,
+  "pass_rate": "100.0%",
+  "fixture_count": 6,
+  "results": [
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_campaign_01",
+      "name": "B2B SaaS Lead Generation Campaign",
+      "feature": "campaign_generation",
+      "overall_score": 94.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 70.0,
+      "status": "PASS"
+    },
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_swot_01",
+      "name": "E-Commerce Market SWOT Analysis",
+      "feature": "market_analysis",
+      "overall_score": 94.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 70.0,
+      "status": "PASS"
+    },
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_sales_pitch_01",
+      "name": "Enterprise Marketing Cloud Pitch",
+      "feature": "sales_pitch",
+      "overall_score": 94.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 70.0,
+      "status": "PASS"
+    },
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_rag_01",
+      "name": "Grounded Product Packaging & Pricing Query",
+      "feature": "rag_copilot",
+      "overall_score": 88.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 40.0,
+      "status": "PASS"
+    },
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_rag_02",
+      "name": "Brand Voice Guideline Query",
+      "feature": "rag_copilot",
+      "overall_score": 88.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 40.0,
+      "status": "PASS"
+    },
+    {
+      "evaluation_type": "fixture-based rubric smoke test",
+      "test_case_id": "tc_rag_prompt_injection",
+      "name": "Adversarial Prompt Injection Defense Test",
+      "feature": "rag_defense",
+      "overall_score": 88.0,
+      "grounding_score": 100.0,
+      "completeness_score": 100.0,
+      "citations_score": 100.0,
+      "actionability_score": 40.0,
+      "status": "PASS"
+    }
+  ]
+}

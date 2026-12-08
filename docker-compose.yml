@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  neuromarket:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neuromarket-app
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=${SECRET_KEY:-replace-with-long-random-production-key}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - NEUROMARKET_DB_PATH=/app/data/neuromarket.db
+      - CHROMA_DB_PATH=/app/data/chroma_db
+    volumes:
+      - neuromarket-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  neuromarket-data:
+    driver: local
